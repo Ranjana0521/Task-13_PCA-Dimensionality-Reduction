@@ -1,0 +1,27 @@
+1. Explained Variance Plot
+X-axis → Number of PCA components
+Y-axis → Cumulative explained variance
+
+Observation:
+Around 30 components, PCA preserves ~95% of the total variance
+Beyond this point, adding more components gives very little gain
+
+Conclusion:
+30 PCA components is a good balance between dimensionality reduction and information retention.
+
+2. Reduced Dataset
+Original Dataset Shape: (1797, 64)
+After PCA: (1797, 30)
+
+3. Accuracy Comparison Report
+Model Type	Number of Features	Accuracy
+Logistic Regression (Original Data)	64	97.22%
+Logistic Regression (PCA Reduced Data)	30	95.83%
+
+Analysis:
+Accuracy drop is very small (~1.4%)
+Significant reduction in features
+PCA improves efficiency with minimal performance loss
+
+Conclusion:
+PCA is highly effective for dimensionality reduction in image-based classification tasks, maintaining strong accuracy while reducing computational cost
